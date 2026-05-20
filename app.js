@@ -64,11 +64,10 @@ function pay() {
     alert('El carrito está vacío.');
     return;
   }
-  // BUG intencional: línea 68
-  throw new Error('Simulated critical payment error'); // <- Línea exacta del error (línea 68)
 
-  // Código que normalmente procesaría el pago (no alcanzado)
-  // ...
+  alert('Compra exitosa. Gracias por tu pedido.');
+  cart.length = 0;
+  renderCart();
 }
 
 document.addEventListener('DOMContentLoaded', () => {

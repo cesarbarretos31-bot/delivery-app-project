@@ -1,0 +1,18 @@
+/* styles.css - Estilos básicos para la demo de Delivery */
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#f7f7f7;color:#222}
+header{background:#ff7043;color:#fff;padding:16px}
+main{display:flex;gap:20px;padding:20px}
+#menu-section{flex:2}
+#cart-section{flex:1;background:#fff;padding:16px;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+.menu{display:flex;flex-direction:column;gap:12px}
+.product{background:#fff;padding:12px;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,0.06);display:flex;justify-content:space-between;align-items:center}
+.product h3{margin:0;font-size:1rem}
+.product p{margin:0;color:#666}
+button{background:#1976d2;color:#fff;border:none;padding:8px 10px;border-radius:4px;cursor:pointer}
+button.pay{width:100%;background:#388e3c}
+button:active{transform:translateY(1px)}
+#cart-items{list-style:none;padding:0;margin:0 0 12px 0}
+#cart-items li{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid #eee}
+#cart-items li button{background:#e53935;padding:6px 8px;border-radius:4px}
+.total{font-weight:700;margin-bottom:12px}
